@@ -30,6 +30,10 @@ Conventions specific to this repo (in addition to the global standards).
 - Run builds through `node-toolbox` (see [[infrastructure]]).
 - Don't commit build output or secrets. No API keys in source.
 
+## Cross-promotion
+
+- Footer banner links to munro.sk (Jamie's personal site, web/IT services). Plain outbound link, no script or data sharing; keep Slovak copy and BEM class `.footer-banner`.
+
 ## External embeds
 
 - Third-party embeds (Bookio) are the only external scripts. Any new embed that processes personal data must be reflected in the privacy policy and [[security]].

@@ -28,6 +28,7 @@ Prioritised backlog. See [[ideas]] for the raw pool.
 - [ ] Refine privacy policy retention periods; add security headers / CSP via `netlify.toml`.
 
 ## Done
+- 2026-12-15: footer banner (Slovak) cross-promoting web/IT services ("we" voice), links to https://munro.sk/sk/. Markup in `src/includes/footer.njk`, styles `.footer-banner` in `src/scss/_custom.scss`.
 
 - SEO/AI optimisation: JSON-LD, `lang=sk`, `<h1>`s, sitemap, robots, llms.txt, canonical + meta fixes.
 - Imprint rewritten to Slovak legal minimum; GDPR privacy policy added.

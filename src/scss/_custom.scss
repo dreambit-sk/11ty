@@ -61,3 +61,21 @@ body {
 .wrapper {
   width: 100vw;
 }
+
+.footer-banner {
+  margin: $spacer * 2 0 $spacer;
+  padding: $spacer * 1.5;
+  background: $gray-100;
+  border: 1px solid $gray-300;
+  border-radius: $border-radius;
+  color: $gray-900;
+
+  &__title {
+    margin: 0 0 $spacer * 0.25;
+    font-weight: 700;
+  }
+
+  &__text {
+    margin: 0 0 $spacer * 0.5;
+  }
+}
