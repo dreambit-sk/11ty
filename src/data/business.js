@@ -26,8 +26,8 @@ module.exports = {
 
   // Contact
   email: "jarka@dreambit.sk",
-  // Shown on the imprint page only
-  imprintEmail: "finance@dreambit.sk",
+  // Shown on the imprint and privacy pages
+  legalEmail: "finance@dreambit.sk",
   foundingDate: "2024-03-14",
 
   // Local reach (used for areaServed in JSON-LD + local SEO copy)

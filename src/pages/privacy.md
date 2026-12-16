@@ -16,7 +16,7 @@ Vaše osobné údaje spracúvame v súlade s Nariadením Európskeho parlamentu 
 
 IČO: {{ business.ico }}
 
-E-mail: [{{ business.email }}](mailto:{{ business.email }})
+E-mail: [{{ business.legalEmail }}](mailto:{{ business.legalEmail }})
 
 ## 2. Aké údaje spracúvame
 
@@ -60,7 +60,7 @@ Ako dotknutá osoba máte právo na:
 - odvolať súhlas, ak je spracúvanie založené na súhlase,
 - podať sťažnosť dozornému orgánu.
 
-Svoje práva si môžete uplatniť e-mailom na [{{ business.email }}](mailto:{{ business.email }}).
+Svoje práva si môžete uplatniť e-mailom na [{{ business.legalEmail }}](mailto:{{ business.legalEmail }}).
 
 ## 8. Dozorný orgán
 
