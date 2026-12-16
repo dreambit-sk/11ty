@@ -18,9 +18,8 @@ module.exports = {
   icDph: "SK2122212213",
 
   // Commercial register entry (Obchodný register)
-  // TODO: fill in the exact vložka number from the ORSR extract / registration docs.
   registerCourt: "Mestský súd Bratislava III",
-  registerEntry: "oddiel Sro, vložka č. XXXXX/B",
+  registerEntry: "oddiel Sro, vložka č. 177006/B",
 
   // People
   executives: ["Jarmila Munro", "Jamie Robert Munro"],

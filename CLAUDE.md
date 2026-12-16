@@ -15,7 +15,7 @@
 - **Build runs in `node-toolbox`** — `flatpak-spawn --host toolbox run --container node-toolbox npm run build`. Node/npm are not on the host PATH.
 - **Never edit `_site/` or `dist/`** — generated output (gitignored). Edit `src/` and `.eleventy.js`.
 - **Legal + contact data lives in one place:** [src/data/business.js](src/data/business.js). Imprint, privacy page, JSON-LD and llms.txt all read from it.
-- **Open TODOs (legal):** register `vložka` number is a placeholder (`XXXXX/B`); Bookio's exact operator + privacy link + DPA still to confirm. See [[roadmap]].
+- **Open TODOs (legal):** Bookio's exact operator + privacy link + DPA still to confirm. See [[roadmap]].
 - **Light-only design** — `color-scheme: only light` declared (meta + `:root`). Don't remove; it shields against mobile force-dark.
 - **Node version** is set in 3 places (`netlify.toml`, `.nvmrc`, `package.json` engines) **and** the Netlify UI (Dependency management). `netlify.toml` wins at build time.
 

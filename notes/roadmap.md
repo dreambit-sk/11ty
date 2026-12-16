@@ -10,7 +10,7 @@ Prioritised backlog. See [[ideas]] for the raw pool.
 
 ## Now — legal must-fix
 
-- [ ] **Register `vložka` number** — replace placeholder `XXXXX/B` in `src/data/business.js` with the real value from ORSR. Legally required in the imprint.
+- [x] **Register `vložka` number**: set to 177006/B in `src/data/business.js` (2026-12-16).
 - [ ] **Bookio processor details** — confirm operator legal name, link its privacy policy in `privacy.md`, and ensure a signed **DPA (spracovateľská zmluva)** exists. See [[security]].
 - [ ] **Set Netlify UI Node.js = 22.x** (Dependency management) to clear EOL/agent banners. Build already pinned to 22 via `netlify.toml`. See [[infrastructure]].
 
