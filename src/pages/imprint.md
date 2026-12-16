@@ -15,7 +15,9 @@ Prevádzkovateľ webovej stránky a poskytovateľ služieb:
 Sídlo: {{ business.street }}, {{ business.postalCode }} {{ business.city }}, {{ business.country }}
 
 IČO: {{ business.ico }}
+
 DIČ: {{ business.dic }}
+
 IČ DPH: {{ business.icDph }}
 
 Spoločnosť zapísaná v Obchodnom registri {{ business.registerCourt }}, {{ business.registerEntry }}.

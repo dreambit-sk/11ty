@@ -13,7 +13,9 @@ Vaše osobné údaje spracúvame v súlade s Nariadením Európskeho parlamentu 
 ## 1. Prevádzkovateľ
 
 **{{ business.legalName }}**, {{ business.street }}, {{ business.postalCode }} {{ business.city }}, {{ business.country }}
+
 IČO: {{ business.ico }}
+
 E-mail: [{{ business.email }}](mailto:{{ business.email }})
 
 ## 2. Aké údaje spracúvame
