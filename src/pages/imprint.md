@@ -24,7 +24,7 @@ Konatelia: {% for person in business.executives %}{{ person }}{% if not loop.las
 
 ## Kontakt
 
-E-mail: [{{ business.email }}](mailto:{{ business.email }})
+E-mail: [{{ business.imprintEmail }}](mailto:{{ business.imprintEmail }})
 
 ## Orgán dozoru
 
